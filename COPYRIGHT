@@ -1,0 +1,9 @@
+SQLite (sqlite3.c, sqlite3.h, shell.c, sqlite3ext.h) — PUBLIC DOMAIN.
+Усі автори присвятили код і документацію SQLite суспільному надбанню.
+Див. https://sqlite.org/copyright.html
+
+Autotools-скафолд (configure, config.guess, config.sub, install-sh, ltmain.sh,
+compile, depcomp, missing, aclocal.m4) — стандартні GNU-файли під власними
+permissive-ліцензіями (GPL з autoconf-винятком / MIT-подібні).
+
+Провенанс, версія, SHA256, SQLITE_SOURCE_ID — PROVENANCE.md.
